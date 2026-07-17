@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">TMS</string>
+
+    <!-- Login -->
+    <string name="login_heading">Sign In</string>
+    <string name="login_subheading">Enter your username and password</string>
+    <string name="login_username_placeholder">yourname@company.com</string>
+    <string name="login_password_placeholder">••••••••</string>
+    <string name="login_username_label">Username</string>
+    <string name="login_password_label">Password</string>
+    <string name="login_forgot_password">Forgotten password?</string>
+    <string name="login_contact_admin">Contact system admin.</string>
+    <string name="login_sign_in_button">Sign In</string>
+    <string name="login_tagline_title">Transport Management System</string>
+    <string name="login_tagline_body">One platform for fleet allocation, tracking, and vehicle requisitions across your enterprise.</string>
+    <string name="login_error_required_fields">Username and password are required</string>
+    <string name="login_error_invalid_credentials">Username/Password is invalid!</string>
+
+    <!-- Nav shell -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_my_requisition">My Requisition</string>
+    <string name="nav_logout">Log Out</string>
+    <string name="nav_open_menu">Open menu</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_notifications">Notifications</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_error_generic">Something went wrong. Please try again.</string>
+    <string name="dashboard_need_vehicle_title">Need a vehicle?</string>
+    <string name="dashboard_need_vehicle_subtitle">Submit a request in under a minute</string>
+    <string name="dashboard_requisition_now">Requisition Now</string>
+    <string name="dashboard_stat_all">All Requisitions</string>
+    <string name="dashboard_stat_approved">Approved</string>
+    <string name="dashboard_stat_assigned">Assigned</string>
+    <string name="dashboard_stat_pending">Pending</string>
+    <string name="dashboard_stat_rejected">Rejected</string>
+    <string name="dashboard_recent_requisitions">Recent Requisitions</string>
+    <string name="dashboard_view_all">View All</string>
+    <string name="dashboard_no_recent_requisitions">No recent requisitions found</string>
+    <string name="dashboard_retry">Retry</string>
+
+    <!-- Requisition list -->
+    <string name="requisition_list_title">My Requisitions</string>
+    <string name="requisition_list_search_placeholder">Search pickup, drop, purpose…</string>
+    <string name="requisition_list_filter_dates">Filter by date</string>
+    <string name="requisition_list_reset">Reset</string>
+    <string name="requisition_list_empty">No requisitions found</string>
+    <string name="requisition_list_cancel">Cancel</string>
+    <string name="requisition_list_cancel_confirm_title">Cancel this requisition?</string>
+    <string name="requisition_list_cancel_confirm_body">This can\'t be undone.</string>
+    <string name="requisition_list_cancel_confirm_yes">Yes, cancel</string>
+    <string name="requisition_list_cancel_confirm_no">Keep it</string>
+    <string name="requisition_list_cancel_failed">Could not cancel this requisition</string>
+    <string name="requisition_list_load_failed">Could not load requisitions</string>
+    <string name="requisition_list_new_fab">New requisition</string>
+    <string name="requisition_list_sort_by">Sort</string>
+    <string name="requisition_list_date_range_invalid">End date can\'t be before start date</string>
+    <string name="dialog_ok">OK</string>
+    <string name="dialog_cancel">Cancel</string>
+
+    <!-- New Requisition -->
+    <string name="new_requisition_title">New Vehicle Requisition</string>
+    <string name="new_requisition_toggle_passenger">Passenger Vehicle</string>
+    <string name="new_requisition_toggle_logistics">Logistics Support</string>
+    <string name="new_requisition_section_trip_details">Trip Details</string>
+    <string name="new_requisition_section_passenger_details">Passenger Details</string>
+    <string name="new_requisition_section_purpose">Purpose</string>
+    <string name="new_requisition_section_vehicle_details">Vehicle Details</string>
+    <string name="new_requisition_section_requester_details">Requester Details</string>
+    <string name="new_requisition_field_pickup_datetime">Pickup Date &amp; Time</string>
+    <string name="new_requisition_field_pickup_location">Pickup Location</string>
+    <string name="new_requisition_field_drop_location">Drop Location</string>
+    <string name="new_requisition_field_used_type">Trip Type</string>
+    <string name="new_requisition_field_customer_name">Customer Name</string>
+    <string name="new_requisition_field_number_of_persons">No. of Persons</string>
+    <string name="new_requisition_field_required_for">Required For</string>
+    <string name="new_requisition_field_user_type">User Type</string>
+    <string name="new_requisition_field_select_employees">Select Employees</string>
+    <string name="new_requisition_field_purpose">Purpose of trip</string>
+    <string name="new_requisition_field_remarks">Remarks (optional)</string>
+    <string name="new_requisition_field_vehicle_type">Vehicle Type</string>
+    <string name="new_requisition_field_user_department">User Department</string>
+    <string name="new_requisition_field_loading_capacity">Loading Capacity</string>
+    <string name="new_requisition_field_goods_weight">Goods Weight</string>
+    <string name="new_requisition_field_store_name">Store Name</string>
+    <string name="new_requisition_field_goods_details">Goods Details</string>
+    <string name="new_requisition_submit">Submit Requisition</string>
+    <string name="new_requisition_error_required">This field is required</string>
+    <string name="new_requisition_error_number_invalid">Enter a valid number of persons</string>
+    <string name="new_requisition_error_select_employee">Select at least one employee</string>
+    <string name="new_requisition_submit_failed">Could not submit requisition. Please try again.</string>
+    <string name="new_requisition_submitted">Requisition submitted</string>
+</resources>
