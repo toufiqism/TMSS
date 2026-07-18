@@ -1,9 +1,7 @@
 package com.banglatrac.tmss.ui.theme
 
 import android.app.Activity
-import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.SideEffect
@@ -35,41 +33,23 @@ private val LightColorScheme = lightColorScheme(
     outlineVariant = TmsDivider
 )
 
-private val DarkColorScheme = darkColorScheme(
-    primary = TmsGreen,
-    onPrimary = TmsSurfaceWhite,
-    primaryContainer = TmsGreenDark,
-    onPrimaryContainer = TmsSurfaceWhite,
-    secondary = TmsGreenDark,
-    onSecondary = TmsSurfaceWhite,
-    secondaryContainer = TmsGreenDark,
-    onSecondaryContainer = TmsSurfaceWhite,
-    error = TmsStatusRejectedRed,
-    onError = TmsSurfaceWhite,
-    background = TmsLauncherNavy,
-    onBackground = TmsSurfaceWhite,
-    surface = TmsLauncherNavy,
-    onSurface = TmsSurfaceWhite
-)
-
 /**
- * dynamicColor defaults to false: this app has an explicit brand palette from the TMS redesign,
- * and Material You dynamic color would override it with wallpaper-derived colors on Android 12+.
+ * This app is light-only: an explicit brand palette from the TMS redesign, no dark theme variant.
+ * dynamicColor defaults to false so Material You wallpaper-derived colors never override it on Android 12+.
  */
 @Composable
 fun TMSSTheme(
-    darkTheme: Boolean = isSystemInDarkTheme(),
     dynamicColor: Boolean = false,
     content: @Composable () -> Unit
 ) {
-    val colorScheme = if (darkTheme) DarkColorScheme else LightColorScheme
+    val colorScheme = LightColorScheme
     val view = LocalView.current
 
     if (!view.isInEditMode) {
         SideEffect {
             val window = (view.context as Activity).window
             window.statusBarColor = colorScheme.background.toArgb()
-            WindowCompat.getInsetsController(window, view).isAppearanceLightStatusBars = !darkTheme
+            WindowCompat.getInsetsController(window, view).isAppearanceLightStatusBars = true
         }
     }
 
