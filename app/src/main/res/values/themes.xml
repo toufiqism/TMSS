@@ -1,4 +1,19 @@
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
 
     <style name="Theme.TMSS" parent="Theme.MaterialComponents.Light" />
+
+    <!--
+      Launch theme. Replaces the Android 12+ default system splash (app icon on a stock
+      background) with the app's own logo on the page background, so the launch frame blends
+      into the first Compose screen instead of flashing a mismatched icon.
+      The OS auto-dismisses this splash once the first frame is drawn (no installSplashScreen()
+      call needed). On API 30 there is no system splash, so only windowBackground applies —
+      same color, so still no flash.
+    -->
+    <style name="Theme.TMSS.Splash" parent="Theme.TMSS">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@color/tms_page_background</item>
+        <item name="android:windowSplashScreenBackground" tools:targetApi="s">@color/tms_page_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon" tools:targetApi="s">@drawable/bg_splash_logo</item>
+    </style>
 </resources>

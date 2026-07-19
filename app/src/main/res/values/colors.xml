@@ -7,4 +7,6 @@
     <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <!-- Matches TmsPageBackground (Color.kt) so the launch/splash frame blends into the app. -->
+    <color name="tms_page_background">#FFF0F3EE</color>
 </resources>
